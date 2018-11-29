@@ -1,6 +1,6 @@
 # Before You Start
 
-Before you can start writing code, you need to make a choice. FTC offers 3 ways to program your robot, and I'll describe each of them below. 
+Before you can start writing code, you need to make a choice. FTC offers 3 ways to program your robot, and I'll quickly run through the Pros and Cons below. After that, you need to make your own decision.  
 
 ### 1. Blocks
 
